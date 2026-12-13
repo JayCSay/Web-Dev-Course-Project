@@ -1,12 +1,21 @@
 /*Look at me im a styles sheet*/
 nav[aria-label = "Main Navigation Menu"] {
   /*What the background the links are displayed on looks like*/
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background-color: #c9a512;
 }
 
-nav[aria-label = "Main Navigation Menu"] {
+nav[aria-label = "Main Navigation Menu"] a {
   /*What each link looks like*/
+  padding: 0.5rem 0.5rem;
+  color: #330962;
 }
 
-nav [aria-label = "Main Navigation Menu"] {
-  /*Highlight the link being hovered over*/
+nav[aria-label = "Main Navigation Menu"] a:hover, 
+nav[aria-label = "Main Navigation Menu"] a:focus-visible {
+  /*Highlight the link being hovered over (mouse OR keyboard)*/
+  background-color: #b776ced6;
+  text-decoration: underline;
 }
