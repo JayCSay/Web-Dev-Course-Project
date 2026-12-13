@@ -1,2 +1,2 @@
-# Web-Dev-Course-Project
-Final Project for Web Dev Class
+# Final Project For Web Dev
+Personal Website for Networking
