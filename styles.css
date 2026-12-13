@@ -1,1 +1,12 @@
 /*Look at me im a styles sheet*/
+nav[aria-label = "Main Navigation Menu"] {
+  /*What the background the links are displayed on looks like*/
+}
+
+nav[aria-label = "Main Navigation Menu"] {
+  /*What each link looks like*/
+}
+
+nav [aria-label = "Main Navigation Menu"] {
+  /*Highlight the link being hovered over*/
+}
