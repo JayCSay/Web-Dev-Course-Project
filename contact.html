@@ -16,6 +16,42 @@
     </nav>
   </header>
   <main>
+    <section class="contact-card" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <p>Have a question or want to talk about a project? Shoot me a message!</p>
+      <form action="https://wp.zybooks.com/form-viewer.php" method="POST" id="contact-form">
+        <p id="form-feedback" class="form-feedback" role="alert" aria-live="polite"></p>
+        <div class="form-field">
+          <label for="full-name">Name</label>
+          <input type="text" id="full-name" name="fullName" autocomplete="name" minlength="5" maxlength="50" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="phone">Number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(603) 123-4567" pattern="\([0-9]{3}\) [0-9]{3}-[0-9]{4}" required>
+        </div>
+        <div class="form-field">
+          <label for="birthday">Birthday</label>
+          <input type="date" id="birthday" name="birthday" autocomplete="bday" required>
+        </div>
+        <div class="form-field">
+          <label for="message">Comment(s)/Question(s)</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <div class="form-field">
+          <label for="password">Create a password</label>
+          <input type="password" id="password" name="password" autocomplete="new-password" required>
+        </div>
+        <div class="form-field">
+          <label for="confirm-password">Confirm password</label>
+          <input type="password" id="confirm-password" name="confirmPassword" autocomplete="new-password" required>
+        </div>
+        <button type="submit">Send</button>
+      </form>
+    </section>
     <h2>Open 24/7</h2>
   </main>
   <footer>
