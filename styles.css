@@ -34,3 +34,70 @@ h4 {
   font-size: 0.25rem;
   font-family: Arial, Helvetica, sans-serif;
 }
+.contact-card {
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: #fff;
+  border: 1px solid #e6deef;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.5rem 1.5rem #33096212;
+}
+
+.contact-card h2 {
+  margin-top: 0;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.35rem;
+  margin-block: 1rem;
+}
+
+.form-field label {
+  color: #330962;
+  font-weight: 700;
+}
+
+.form-field input,
+.form-field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #9587a5;
+  border-radius: 0.35rem;
+  color: #282332;
+  background: #fff;
+  font: inherit;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 3px solid #b776ce80;
+  border-color: #330962;
+}
+
+.form-feedback {
+  color: #8b1e2d;
+  font-weight: 700;
+}
+
+.form-feedback:empty {
+  display: none;
+}
+
+button[type="submit"] {
+  padding: 0.75rem 1.25rem;
+  border: 0;
+  border-radius: 0.35rem;
+  color: #fff;
+  background: #330962;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus-visible {
+  background: #512184;
+}
